@@ -1,16 +1,16 @@
 {
-  "tradeDate": "2026-11-30",
-  "generatedAt": "2026-11-30T16:13:19+09:00",
-  "sourceUniverseCount": 2499,
-  "exactDateUniverseCount": 2499,
-  "candidateCount": 149,
+  "tradeDate": "2026-12-01",
+  "generatedAt": "2026-12-01T16:04:15+09:00",
+  "sourceUniverseCount": 2497,
+  "exactDateUniverseCount": 2497,
+  "candidateCount": 152,
   "technicalDiscoveryCount": 100,
   "growthDiscoveryLimit": 40,
   "carryoverDays": 10,
   "secondaryProvider": "Naver Finance KRX/Koscom",
-  "priceVerifiedCount": 44,
+  "priceVerifiedCount": 75,
   "pricePendingCount": 0,
-  "priceMismatchCount": 105,
+  "priceMismatchCount": 77,
   "aiInputReady": true,
   "policy": "Candidate pool = technical top100 + recent AI ranks + active recommendations + consensus-growth candidates. Technical score is discovery/timing only and must never be an exclusion gate for a fundamentally strong company. Final ranking remains fundamentals/industry 70 + technical 30. Price mismatch is a validation flag for final picks, not a reason to delete the company from the research pool."
 }
