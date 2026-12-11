@@ -1,51 +1,51 @@
 {
-  "collectedAt": "2026-12-10T01:05:39Z",
-  "generatedAt": "2026-12-10T01:05:39Z",
+  "collectedAt": "2026-12-11T03:49:45Z",
+  "generatedAt": "2026-12-11T03:49:45Z",
   "groups": [
     {
       "family": "DRAM",
       "items": [
         {
-          "average": 56.167,
-          "changePct": -0.59,
-          "dailyHigh": 70.0,
-          "dailyLow": 39.0,
+          "average": 55.0,
+          "changePct": -1.49,
+          "dailyHigh": 68.0,
+          "dailyLow": 38.0,
           "family": "DRAM",
           "groupKey": "dram-chip",
           "groupName": "DRAM 칩 현물",
           "key": "ddr5-16gb",
           "name": "DDR5 16Gb (2Gx8) 4800/5600",
-          "sessionHigh": 70.0,
-          "sessionLow": 39.0,
+          "sessionHigh": 68.0,
+          "sessionLow": 38.0,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         },
         {
-          "average": 72.125,
-          "changePct": -1.2,
-          "dailyHigh": 102.0,
-          "dailyLow": 40.5,
+          "average": 70.625,
+          "changePct": -1.4,
+          "dailyHigh": 100.0,
+          "dailyLow": 40.0,
           "family": "DRAM",
           "groupKey": "dram-chip",
           "groupName": "DRAM 칩 현물",
           "key": "ddr4-16gb",
           "name": "DDR4 16Gb (2Gx8) 3200",
-          "sessionHigh": 102.0,
-          "sessionLow": 40.5,
+          "sessionHigh": 100.0,
+          "sessionLow": 40.0,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         },
         {
-          "average": 40.696,
-          "changePct": -0.27,
-          "dailyHigh": 72.0,
+          "average": 40.321,
+          "changePct": -0.7,
+          "dailyHigh": 70.0,
           "dailyLow": 24.0,
           "family": "DRAM",
           "groupKey": "dram-chip",
           "groupName": "DRAM 칩 현물",
           "key": "ddr4-8gb",
           "name": "DDR4 8Gb (1Gx8) 3200",
-          "sessionHigh": 72.0,
+          "sessionHigh": 70.0,
           "sessionLow": 24.0,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
@@ -54,10 +54,10 @@
       "key": "dram-chip",
       "name": "DRAM 칩 현물",
       "provider": "TrendForce",
-      "sourceDate": "2026-12-09",
+      "sourceDate": "2026-12-11",
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "stale": false,
-      "updatedAt": "2026-12-09T18:10:00+08:00"
+      "updatedAt": "2026-12-11T11:00:00+08:00"
     },
     {
       "family": "DRAM",
@@ -893,51 +893,63 @@
         "ddr4-8gb": 40.696,
         "ddr5-16gb": 56.167
       }
+    },
+    {
+      "date": "2026-12-11",
+      "provider": "TrendForce",
+      "sourceUrls": [
+        "https://www.trendforce.com/price/dram/module_spot"
+      ],
+      "values": {
+        "ddr4-16gb": 70.625,
+        "ddr4-8gb": 40.321,
+        "ddr5-16gb": 55.0
+      }
     }
   ],
   "historyBasis": "Chart View accumulation of publicly visible latest prices; no paid historical backfill",
   "items": [
     {
-      "average": 56.167,
-      "changePct": -0.59,
-      "dailyHigh": 70.0,
-      "dailyLow": 39.0,
+      "average": 55.0,
+      "changePct": -1.49,
+      "dailyHigh": 68.0,
+      "dailyLow": 38.0,
       "family": "DRAM",
       "groupKey": "dram-chip",
       "groupName": "DRAM 칩 현물",
       "key": "ddr5-16gb",
       "name": "DDR5 16Gb (2Gx8) 4800/5600",
-      "sessionHigh": 70.0,
-      "sessionLow": 39.0,
+      "sessionHigh": 68.0,
+      "sessionLow": 38.0,
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "unit": "USD"
     },
     {
-      "average": 72.125,
-      "changePct": -1.2,
-      "dailyHigh": 102.0,
-      "dailyLow": 40.5,
+      "average": 70.625,
+      "changePct": -1.4,
+      "dailyHigh": 100.0,
+      "dailyLow": 40.0,
       "family": "DRAM",
       "groupKey": "dram-chip",
       "groupName": "DRAM 칩 현물",
       "key": "ddr4-16gb",
       "name": "DDR4 16Gb (2Gx8) 3200",
-      "sessionHigh": 102.0,
-      "sessionLow": 40.5,
+      "sessionHigh": 100.0,
+      "sessionLow": 40.0,
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "unit": "USD"
     },
     {
-      "average": 40.696,
-      "changePct": -0.27,
-      "dailyHigh": 72.0,
+      "average": 40.321,
+      "changePct": -0.7,
+      "dailyHigh": 70.0,
       "dailyLow": 24.0,
       "family": "DRAM",
       "groupKey": "dram-chip",
       "groupName": "DRAM 칩 현물",
       "key": "ddr4-8gb",
       "name": "DDR4 8Gb (1Gx8) 3200",
-      "sessionHigh": 72.0,
+      "sessionHigh": 70.0,
       "sessionLow": 24.0,
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "unit": "USD"
@@ -945,7 +957,7 @@
   ],
   "provider": "TrendForce",
   "schemaVersion": 2,
-  "sourceDate": "2026-12-09",
+  "sourceDate": "2026-12-11",
   "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
   "stale": false,
   "unavailablePriceSeries": [
@@ -965,5 +977,5 @@
       "reason": "공개 페이지에 품목명은 있으나 현재 숫자형 현물/계약 가격이 공개되지 않음"
     }
   ],
-  "updatedAt": "2026-12-09T18:10:00+08:00"
+  "updatedAt": "2026-12-11T11:00:00+08:00"
 }
