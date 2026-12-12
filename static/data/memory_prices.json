@@ -1,13 +1,13 @@
 {
-  "collectedAt": "2026-12-11T03:49:45Z",
-  "generatedAt": "2026-12-11T03:49:45Z",
+  "collectedAt": "2026-12-12T03:42:27Z",
+  "generatedAt": "2026-12-12T03:42:27Z",
   "groups": [
     {
       "family": "DRAM",
       "items": [
         {
-          "average": 55.0,
-          "changePct": -1.49,
+          "average": 54.833,
+          "changePct": -1.79,
           "dailyHigh": 68.0,
           "dailyLow": 38.0,
           "family": "DRAM",
@@ -57,7 +57,7 @@
       "sourceDate": "2026-12-11",
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "stale": false,
-      "updatedAt": "2026-12-11T11:00:00+08:00"
+      "updatedAt": "2026-12-11T18:10:00+08:00"
     },
     {
       "family": "DRAM",
@@ -903,15 +903,15 @@
       "values": {
         "ddr4-16gb": 70.625,
         "ddr4-8gb": 40.321,
-        "ddr5-16gb": 55.0
+        "ddr5-16gb": 54.833
       }
     }
   ],
   "historyBasis": "Chart View accumulation of publicly visible latest prices; no paid historical backfill",
   "items": [
     {
-      "average": 55.0,
-      "changePct": -1.49,
+      "average": 54.833,
+      "changePct": -1.79,
       "dailyHigh": 68.0,
       "dailyLow": 38.0,
       "family": "DRAM",
@@ -977,5 +977,5 @@
       "reason": "공개 페이지에 품목명은 있으나 현재 숫자형 현물/계약 가격이 공개되지 않음"
     }
   ],
-  "updatedAt": "2026-12-11T11:00:00+08:00"
+  "updatedAt": "2026-12-11T18:10:00+08:00"
 }
