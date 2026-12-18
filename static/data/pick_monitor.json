@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T21:49:11+09:00",
+  "generatedAt": "2026-12-18T23:18:26+09:00",
   "source": "static/data/ai_daily_rankings.json",
   "sourceUpdated": "2026-10-20T17:28:35+09:00",
   "policy": {
@@ -634,10 +634,10 @@
       "technical": {
         "tradeDate": "2026-12-18",
         "scoreAtPick": null,
-        "score": 24.0,
+        "score": 25.0,
         "previousTradeDate": "2026-12-17",
         "previousScore": 22.0,
-        "dayDelta": 2.0,
+        "dayDelta": 3.0,
         "deltaFromPick": null,
         "rsi14": 49.8,
         "ret5": 5.15,
@@ -647,7 +647,7 @@
         "signalLabel": "기술 흐름 개선",
         "severity": "green",
         "reasons": [
-          "기술점수 전일 대비 +2점 개선"
+          "기술점수 전일 대비 +3점 개선"
         ],
         "advisoryOnly": true
       }
