@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:59:46.631169+00:00",
+  "generatedAt": "2026-12-19T00:20:41.617456+00:00",
   "source": "github-actions-daily-change-v67",
   "heatmap": {
     "results": [
@@ -86,40 +86,40 @@
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
-        "price": 141.225,
-        "change": 2.5078,
+        "price": 141.22,
+        "change": 2.5042,
         "marketCap": 3306480205824.0,
-        "asOf": "2026-12-18T20:59:34+00:00",
+        "asOf": "2026-12-18T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
       {
         "ticker": "AAPL",
         "name": "Apple Inc.",
-        "price": 337.69,
-        "change": 2.7256,
+        "price": 337.76,
+        "change": 2.7469,
         "marketCap": 4777164406784.0,
-        "asOf": "2026-12-18T20:59:44+00:00",
+        "asOf": "2026-12-18T21:00:00+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
-        "price": 452.54,
-        "change": 3.0373,
+        "price": 452.15,
+        "change": 2.9485,
         "marketCap": 3261584637952.0,
-        "asOf": "2026-12-18T20:59:43+00:00",
+        "asOf": "2026-12-18T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc.",
-        "price": 282.58,
-        "change": 0.9503,
+        "price": 282.49,
+        "change": 0.9181,
         "marketCap": 3441336516608.0,
-        "asOf": "2026-12-18T20:59:44+00:00",
+        "asOf": "2026-12-18T21:00:02+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
@@ -129,57 +129,57 @@
         "price": 264.38,
         "change": 1.908,
         "marketCap": 2805252227072.0,
-        "asOf": "2026-12-18T20:59:44+00:00",
+        "asOf": "2026-12-18T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufactur",
-        "price": 355.52,
-        "change": -0.4341,
+        "price": 355.06,
+        "change": -0.5629,
         "marketCap": 1851933982720.0,
-        "asOf": "2026-12-18T20:59:41+00:00",
+        "asOf": "2026-12-18T21:00:02+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
       {
         "ticker": "META",
         "name": "Meta Platforms, Inc.",
-        "price": 712.68,
-        "change": 1.2617,
+        "price": 712.46,
+        "change": 1.2305,
         "marketCap": 1799082475520.0,
-        "asOf": "2026-12-18T20:59:44+00:00",
+        "asOf": "2026-12-18T21:00:00+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom Inc.",
-        "price": 391.3,
-        "change": 0.5783,
+        "price": 391.05,
+        "change": 0.5141,
         "marketCap": 1857180663808.0,
-        "asOf": "2026-12-18T20:59:45+00:00",
+        "asOf": "2026-12-18T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "price": 393.02,
-        "change": 4.5183,
+        "price": 393.33,
+        "change": 4.6007,
         "marketCap": 1486355562496.0,
-        "asOf": "2026-12-18T20:59:45+00:00",
+        "asOf": "2026-12-18T21:00:00+00:00",
         "source": "Yahoo daily close",
         "stale": false
       },
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices, Inc.",
-        "price": 512.91,
-        "change": 1.1298,
+        "price": 512.84,
+        "change": 1.116,
         "marketCap": 839416152064.0,
-        "asOf": "2026-12-18T20:59:45+00:00",
+        "asOf": "2026-12-18T21:00:02+00:00",
         "source": "Yahoo daily close",
         "stale": false
       }
