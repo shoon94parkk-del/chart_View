@@ -1,52 +1,52 @@
 {
-  "collectedAt": "2026-12-20T15:49:02Z",
-  "generatedAt": "2026-12-20T15:49:02Z",
+  "collectedAt": "2026-12-21T19:56:56Z",
+  "generatedAt": "2026-12-21T19:56:56Z",
   "groups": [
     {
       "family": "DRAM",
       "items": [
         {
-          "average": 51.333,
-          "changePct": -1.28,
-          "dailyHigh": 65.0,
-          "dailyLow": 35.0,
+          "average": 50.833,
+          "changePct": -0.97,
+          "dailyHigh": 64.0,
+          "dailyLow": 34.5,
           "family": "DRAM",
           "groupKey": "dram-chip",
           "groupName": "DRAM 칩 현물",
           "key": "ddr5-16gb",
           "name": "DDR5 16Gb (2Gx8) 4800/5600",
-          "sessionHigh": 65.0,
-          "sessionLow": 35.0,
+          "sessionHigh": 64.0,
+          "sessionLow": 34.5,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         },
         {
-          "average": 67.0,
-          "changePct": -0.74,
-          "dailyHigh": 95.0,
-          "dailyLow": 38.0,
+          "average": 66.25,
+          "changePct": -1.12,
+          "dailyHigh": 94.0,
+          "dailyLow": 37.0,
           "family": "DRAM",
           "groupKey": "dram-chip",
           "groupName": "DRAM 칩 현물",
           "key": "ddr4-16gb",
           "name": "DDR4 16Gb (2Gx8) 3200",
-          "sessionHigh": 95.0,
-          "sessionLow": 38.0,
+          "sessionHigh": 94.0,
+          "sessionLow": 37.0,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         },
         {
-          "average": 39.0,
-          "changePct": -0.92,
-          "dailyHigh": 65.0,
-          "dailyLow": 23.5,
+          "average": 38.8,
+          "changePct": -0.51,
+          "dailyHigh": 62.0,
+          "dailyLow": 23.4,
           "family": "DRAM",
           "groupKey": "dram-chip",
           "groupName": "DRAM 칩 현물",
           "key": "ddr4-8gb",
           "name": "DDR4 8Gb (1Gx8) 3200",
-          "sessionHigh": 65.0,
-          "sessionLow": 23.5,
+          "sessionHigh": 61.0,
+          "sessionLow": 23.4,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         }
@@ -54,56 +54,56 @@
       "key": "dram-chip",
       "name": "DRAM 칩 현물",
       "provider": "TrendForce",
-      "sourceDate": "2026-12-18",
+      "sourceDate": "2026-12-21",
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "stale": false,
-      "updatedAt": "2026-12-18T18:10:00+08:00"
+      "updatedAt": "2026-12-21T18:10:00+08:00"
     },
     {
       "family": "DRAM",
       "items": [
         {
-          "average": 243.667,
-          "changePct": -0.14,
-          "dailyHigh": 279.0,
+          "average": 243.6,
+          "changePct": -0.03,
+          "dailyHigh": 278.0,
           "dailyLow": 225.0,
           "family": "DRAM",
           "groupKey": "dram-module",
           "groupName": "DRAM 모듈 현물",
           "key": "ddr5-udimm-16gb",
           "name": "DDR5 UDIMM 16GB 4800/5600",
-          "sessionHigh": 279.0,
+          "sessionHigh": 278.0,
           "sessionLow": 225.0,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         },
         {
-          "average": 1365.0,
-          "changePct": -12.78,
-          "dailyHigh": 1450.0,
-          "dailyLow": 1280.0,
+          "average": 1320.0,
+          "changePct": -3.3,
+          "dailyHigh": 1400.0,
+          "dailyLow": 1150.0,
           "family": "DRAM",
           "groupKey": "dram-module",
           "groupName": "DRAM 모듈 현물",
           "key": "ddr5-rdimm-32gb",
           "name": "DDR5 RDIMM 32GB 4800/5600",
-          "sessionHigh": 1450.0,
-          "sessionLow": 1280.0,
+          "sessionHigh": 1400.0,
+          "sessionLow": 1150.0,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         },
         {
-          "average": 162.356,
+          "average": 162.05,
           "changePct": -0.19,
-          "dailyHigh": 180.0,
-          "dailyLow": 152.0,
+          "dailyHigh": 178.0,
+          "dailyLow": 151.0,
           "family": "DRAM",
           "groupKey": "dram-module",
           "groupName": "DRAM 모듈 현물",
           "key": "ddr4-udimm-16gb",
           "name": "DDR4 UDIMM 16GB 3200",
-          "sessionHigh": 180.0,
-          "sessionLow": 152.0,
+          "sessionHigh": 178.0,
+          "sessionLow": 151.0,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         }
@@ -111,41 +111,41 @@
       "key": "dram-module",
       "name": "DRAM 모듈 현물",
       "provider": "TrendForce",
-      "sourceDate": "2026-12-07",
+      "sourceDate": "2026-12-14",
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "stale": false,
-      "updatedAt": "2026-12-07T14:40:00+08:00"
+      "updatedAt": "2026-12-14T14:40:00+08:00"
     },
     {
       "family": "DRAM",
       "items": [
         {
-          "average": 12.336,
-          "changePct": 0.0,
+          "average": 12.382,
+          "changePct": 0.37,
           "dailyHigh": 17.5,
-          "dailyLow": 10.3,
+          "dailyLow": 10.5,
           "family": "DRAM",
           "groupKey": "gddr",
           "groupName": "GDDR 현물",
           "key": "gddr5-8gb",
           "name": "GDDR5 8Gb",
           "sessionHigh": 17.5,
-          "sessionLow": 10.3,
+          "sessionLow": 10.5,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         },
         {
-          "average": 12.585,
-          "changePct": 0.18,
+          "average": 12.683,
+          "changePct": 0.78,
           "dailyHigh": 18.0,
-          "dailyLow": 10.5,
+          "dailyLow": 10.8,
           "family": "DRAM",
           "groupKey": "gddr",
           "groupName": "GDDR 현물",
           "key": "gddr6-8gb",
           "name": "GDDR6 8Gb",
           "sessionHigh": 18.0,
-          "sessionLow": 10.5,
+          "sessionLow": 10.8,
           "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
           "unit": "USD"
         }
@@ -153,17 +153,17 @@
       "key": "gddr",
       "name": "GDDR 현물",
       "provider": "TrendForce",
-      "sourceDate": "2026-12-07",
+      "sourceDate": "2026-12-14",
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "stale": false,
-      "updatedAt": "2026-12-07T14:40:00+08:00"
+      "updatedAt": "2026-12-14T14:40:00+08:00"
     },
     {
       "family": "NAND",
       "items": [
         {
-          "average": 4.59,
-          "changePct": -0.11,
+          "average": 4.588,
+          "changePct": -0.04,
           "dailyHigh": 4.75,
           "dailyLow": 4.4,
           "family": "NAND",
@@ -177,47 +177,47 @@
           "unit": "USD"
         },
         {
-          "average": 3.338,
-          "changePct": 0.0,
+          "average": 3.335,
+          "changePct": -0.09,
           "dailyHigh": 3.65,
-          "dailyLow": 2.9,
+          "dailyLow": 2.8,
           "family": "NAND",
           "groupKey": "nand-chip",
           "groupName": "NAND 칩 현물",
           "key": "nand-slc-1gb",
           "name": "SLC 1Gb 128MBx8",
           "sessionHigh": 3.65,
-          "sessionLow": 2.9,
+          "sessionLow": 2.8,
           "sourceUrl": "https://www.trendforce.com/price/flash/wafer_contract",
           "unit": "USD"
         },
         {
-          "average": 45.087,
-          "changePct": 0.41,
+          "average": 45.333,
+          "changePct": 0.55,
           "dailyHigh": 55.0,
-          "dailyLow": 42.3,
+          "dailyLow": 42.8,
           "family": "NAND",
           "groupKey": "nand-chip",
           "groupName": "NAND 칩 현물",
           "key": "nand-mlc-64gb",
           "name": "MLC 64Gb 8GBx8",
           "sessionHigh": 55.0,
-          "sessionLow": 42.3,
+          "sessionLow": 42.8,
           "sourceUrl": "https://www.trendforce.com/price/flash/wafer_contract",
           "unit": "USD"
         },
         {
-          "average": 21.2,
-          "changePct": 0.63,
+          "average": 21.283,
+          "changePct": 0.39,
           "dailyHigh": 24.0,
-          "dailyLow": 20.6,
+          "dailyLow": 20.65,
           "family": "NAND",
           "groupKey": "nand-chip",
           "groupName": "NAND 칩 현물",
           "key": "nand-mlc-32gb",
           "name": "MLC 32Gb 4GBx8",
           "sessionHigh": 24.0,
-          "sessionLow": 20.6,
+          "sessionLow": 20.65,
           "sourceUrl": "https://www.trendforce.com/price/flash/wafer_contract",
           "unit": "USD"
         }
@@ -225,41 +225,41 @@
       "key": "nand-chip",
       "name": "NAND 칩 현물",
       "provider": "TrendForce",
-      "sourceDate": "2026-12-07",
+      "sourceDate": "2026-12-14",
       "sourceUrl": "https://www.trendforce.com/price/flash/wafer_contract",
       "stale": false,
-      "updatedAt": "2026-12-07T14:40:00+08:00"
+      "updatedAt": "2026-12-14T14:40:00+08:00"
     },
     {
       "family": "NAND",
       "items": [
         {
-          "average": 10.069,
-          "changePct": -20.46,
-          "dailyHigh": 15.0,
-          "dailyLow": 8.0,
+          "average": 9.375,
+          "changePct": -6.89,
+          "dailyHigh": 14.0,
+          "dailyLow": 7.5,
           "family": "NAND",
           "groupKey": "nand-wafer",
           "groupName": "NAND TLC 웨이퍼 현물",
           "key": "nand-tlc-512gb",
           "name": "512Gb TLC",
-          "sessionHigh": 15.0,
-          "sessionLow": 8.0,
+          "sessionHigh": 14.0,
+          "sessionLow": 7.5,
           "sourceUrl": "https://www.trendforce.com/price/flash/wafer_contract",
           "unit": "USD"
         },
         {
-          "average": 12.696,
-          "changePct": -23.73,
-          "dailyHigh": 15.5,
-          "dailyLow": 8.5,
+          "average": 11.571,
+          "changePct": -8.86,
+          "dailyHigh": 14.0,
+          "dailyLow": 7.5,
           "family": "NAND",
           "groupKey": "nand-wafer",
           "groupName": "NAND TLC 웨이퍼 현물",
           "key": "nand-tlc-256gb",
           "name": "256Gb TLC",
-          "sessionHigh": 15.5,
-          "sessionLow": 8.5,
+          "sessionHigh": 14.0,
+          "sessionLow": 7.5,
           "sourceUrl": "https://www.trendforce.com/price/flash/wafer_contract",
           "unit": "USD"
         },
@@ -282,10 +282,10 @@
       "key": "nand-wafer",
       "name": "NAND TLC 웨이퍼 현물",
       "provider": "TrendForce",
-      "sourceDate": "2026-12-07",
+      "sourceDate": "2026-12-14",
       "sourceUrl": "https://www.trendforce.com/price/flash/wafer_contract",
       "stale": false,
-      "updatedAt": "2026-12-07T14:40:00+08:00"
+      "updatedAt": "2026-12-14T14:40:00+08:00"
     }
   ],
   "history": [
@@ -920,6 +920,28 @@
       }
     },
     {
+      "date": "2026-12-14",
+      "provider": "TrendForce",
+      "sourceUrls": [
+        "https://www.trendforce.com/price/dram/module_spot",
+        "https://www.trendforce.com/price/flash/wafer_contract"
+      ],
+      "values": {
+        "ddr4-udimm-16gb": 162.05,
+        "ddr5-rdimm-32gb": 1320.0,
+        "ddr5-udimm-16gb": 243.6,
+        "gddr5-8gb": 12.382,
+        "gddr6-8gb": 12.683,
+        "nand-mlc-32gb": 21.283,
+        "nand-mlc-64gb": 45.333,
+        "nand-slc-1gb": 3.335,
+        "nand-slc-2gb": 4.588,
+        "nand-tlc-128gb": 9.967,
+        "nand-tlc-256gb": 11.571,
+        "nand-tlc-512gb": 9.375
+      }
+    },
+    {
       "date": "2026-12-15",
       "provider": "TrendForce",
       "sourceUrls": [
@@ -966,59 +988,71 @@
         "ddr4-8gb": 39.0,
         "ddr5-16gb": 51.333
       }
+    },
+    {
+      "date": "2026-12-21",
+      "provider": "TrendForce",
+      "sourceUrls": [
+        "https://www.trendforce.com/price/dram/module_spot"
+      ],
+      "values": {
+        "ddr4-16gb": 66.25,
+        "ddr4-8gb": 38.8,
+        "ddr5-16gb": 50.833
+      }
     }
   ],
   "historyBasis": "Chart View accumulation of publicly visible latest prices; no paid historical backfill",
   "items": [
     {
-      "average": 51.333,
-      "changePct": -1.28,
-      "dailyHigh": 65.0,
-      "dailyLow": 35.0,
+      "average": 50.833,
+      "changePct": -0.97,
+      "dailyHigh": 64.0,
+      "dailyLow": 34.5,
       "family": "DRAM",
       "groupKey": "dram-chip",
       "groupName": "DRAM 칩 현물",
       "key": "ddr5-16gb",
       "name": "DDR5 16Gb (2Gx8) 4800/5600",
-      "sessionHigh": 65.0,
-      "sessionLow": 35.0,
+      "sessionHigh": 64.0,
+      "sessionLow": 34.5,
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "unit": "USD"
     },
     {
-      "average": 67.0,
-      "changePct": -0.74,
-      "dailyHigh": 95.0,
-      "dailyLow": 38.0,
+      "average": 66.25,
+      "changePct": -1.12,
+      "dailyHigh": 94.0,
+      "dailyLow": 37.0,
       "family": "DRAM",
       "groupKey": "dram-chip",
       "groupName": "DRAM 칩 현물",
       "key": "ddr4-16gb",
       "name": "DDR4 16Gb (2Gx8) 3200",
-      "sessionHigh": 95.0,
-      "sessionLow": 38.0,
+      "sessionHigh": 94.0,
+      "sessionLow": 37.0,
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "unit": "USD"
     },
     {
-      "average": 39.0,
-      "changePct": -0.92,
-      "dailyHigh": 65.0,
-      "dailyLow": 23.5,
+      "average": 38.8,
+      "changePct": -0.51,
+      "dailyHigh": 62.0,
+      "dailyLow": 23.4,
       "family": "DRAM",
       "groupKey": "dram-chip",
       "groupName": "DRAM 칩 현물",
       "key": "ddr4-8gb",
       "name": "DDR4 8Gb (1Gx8) 3200",
-      "sessionHigh": 65.0,
-      "sessionLow": 23.5,
+      "sessionHigh": 61.0,
+      "sessionLow": 23.4,
       "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
       "unit": "USD"
     }
   ],
   "provider": "TrendForce",
   "schemaVersion": 2,
-  "sourceDate": "2026-12-18",
+  "sourceDate": "2026-12-21",
   "sourceUrl": "https://www.trendforce.com/price/dram/module_spot",
   "stale": false,
   "unavailablePriceSeries": [
@@ -1038,5 +1072,5 @@
       "reason": "공개 페이지에 품목명은 있으나 현재 숫자형 현물/계약 가격이 공개되지 않음"
     }
   ],
-  "updatedAt": "2026-12-18T18:10:00+08:00"
+  "updatedAt": "2026-12-21T18:10:00+08:00"
 }
