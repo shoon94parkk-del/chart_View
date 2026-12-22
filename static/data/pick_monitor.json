@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:18:26+09:00",
+  "generatedAt": "2026-12-22T23:04:02+09:00",
   "source": "static/data/ai_daily_rankings.json",
   "sourceUpdated": "2026-10-20T17:28:35+09:00",
   "policy": {
@@ -79,21 +79,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 6.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 24.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 6.0,
-        "dayDelta": 0.0,
+        "dayDelta": 18.0,
         "deltaFromPick": null,
-        "rsi14": 36.6,
-        "ret5": -10.43,
-        "ret20": 3.64,
-        "change1d": -1.1,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "rsi14": 56.0,
+        "ret5": 7.56,
+        "ret20": 15.61,
+        "change1d": 3.86,
+        "signal": "TECH_IMPROVING",
+        "signalLabel": "기술 흐름 개선",
+        "severity": "green",
+        "reasons": [
+          "기술점수 전일 대비 +18점 개선"
+        ],
         "advisoryOnly": true
       }
     },
@@ -153,22 +155,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
         "score": 25.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 23.0,
-        "dayDelta": 2.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 25.0,
+        "dayDelta": 0.0,
         "deltaFromPick": null,
-        "rsi14": 57.7,
-        "ret5": 2.92,
-        "ret20": 43.62,
-        "change1d": 2.13,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "rsi14": 63.4,
+        "ret5": 4.99,
+        "ret20": 49.79,
+        "change1d": 0.14,
+        "signal": "TECH_NORMAL",
+        "signalLabel": "기술 중립",
+        "severity": "neutral",
         "reasons": [
-          "기술점수 전일 대비 +2점 개선"
+          "20일 수익률 +49.8% 급등"
         ],
         "advisoryOnly": true
       }
@@ -228,21 +230,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 12.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 22.0,
-        "dayDelta": 0.0,
+        "dayDelta": -10.0,
         "deltaFromPick": null,
-        "rsi14": 51.2,
-        "ret5": 14.16,
-        "ret20": 13.57,
-        "change1d": -1.0,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "rsi14": 44.4,
+        "ret5": 0.25,
+        "ret20": 7.09,
+        "change1d": -12.46,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
+        "reasons": [
+          "기술점수 전일 대비 -10점"
+        ],
         "advisoryOnly": true
       }
     },
@@ -288,23 +292,21 @@
         "exitReason": "사용자 전량매도 확정"
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
         "score": 26.0,
-        "previousTradeDate": "2026-12-17",
+        "previousTradeDate": "2026-12-18",
         "previousScore": 26.0,
         "dayDelta": 0.0,
         "deltaFromPick": null,
-        "rsi14": 60.0,
-        "ret5": 13.46,
-        "ret20": 37.59,
-        "change1d": -2.18,
+        "rsi14": 56.5,
+        "ret5": -6.65,
+        "ret20": 21.11,
+        "change1d": -1.75,
         "signal": "TECH_NORMAL",
         "signalLabel": "기술 중립",
         "severity": "neutral",
-        "reasons": [
-          "20일 수익률 +37.6% 급등"
-        ],
+        "reasons": [],
         "advisoryOnly": true
       }
     },
@@ -363,21 +365,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
         "score": 23.0,
-        "previousTradeDate": "2026-12-17",
+        "previousTradeDate": "2026-12-18",
         "previousScore": 23.0,
         "dayDelta": 0.0,
         "deltaFromPick": null,
-        "rsi14": 57.1,
-        "ret5": 6.29,
-        "ret20": 18.36,
-        "change1d": -0.41,
+        "rsi14": 60.2,
+        "ret5": 3.67,
+        "ret20": 32.64,
+        "change1d": -1.17,
         "signal": "TECH_NORMAL",
         "signalLabel": "기술 중립",
         "severity": "neutral",
-        "reasons": [],
+        "reasons": [
+          "20일 수익률 +32.6% 급등"
+        ],
         "advisoryOnly": true
       }
     },
@@ -437,22 +441,22 @@
         "exitReason": "사용자 전량매도 확정"
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 20.0,
-        "dayDelta": 2.0,
+        "score": 14.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 22.0,
+        "dayDelta": -8.0,
         "deltaFromPick": null,
-        "rsi14": 49.0,
-        "ret5": 8.64,
-        "ret20": 9.8,
-        "change1d": -1.12,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "rsi14": 45.6,
+        "ret5": 1.48,
+        "ret20": 2.35,
+        "change1d": -4.79,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +2점 개선"
+          "기술점수 전일 대비 -8점"
         ],
         "advisoryOnly": true
       }
@@ -498,22 +502,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 20.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 22.0,
-        "dayDelta": -2.0,
+        "score": 23.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 20.0,
+        "dayDelta": 3.0,
         "deltaFromPick": null,
-        "rsi14": 55.9,
-        "ret5": 17.69,
-        "ret20": 21.43,
-        "change1d": -1.45,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
+        "rsi14": 52.3,
+        "ret5": 5.89,
+        "ret20": 15.59,
+        "change1d": -6.61,
+        "signal": "TECH_IMPROVING",
+        "signalLabel": "기술 흐름 개선",
+        "severity": "green",
         "reasons": [
-          "5일 수익률 +17.7% 급등"
+          "기술점수 전일 대비 +3점 개선"
         ],
         "advisoryOnly": true
       }
@@ -559,21 +563,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 10.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 12.0,
-        "dayDelta": -2.0,
+        "score": 14.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 10.0,
+        "dayDelta": 4.0,
         "deltaFromPick": null,
-        "rsi14": 48.5,
-        "ret5": -5.54,
-        "ret20": -2.07,
-        "change1d": -1.6,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "rsi14": 52.8,
+        "ret5": -1.87,
+        "ret20": 7.51,
+        "change1d": 0.0,
+        "signal": "TECH_IMPROVING",
+        "signalLabel": "기술 흐름 개선",
+        "severity": "green",
+        "reasons": [
+          "기술점수 전일 대비 +4점 개선"
+        ],
         "advisoryOnly": true
       }
     },
@@ -632,22 +638,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 25.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 22.0,
-        "dayDelta": 3.0,
+        "score": 14.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 25.0,
+        "dayDelta": -11.0,
         "deltaFromPick": null,
-        "rsi14": 49.8,
-        "ret5": 5.15,
-        "ret20": 10.06,
-        "change1d": 0.08,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "rsi14": 46.4,
+        "ret5": 2.34,
+        "ret20": 2.07,
+        "change1d": -5.21,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +3점 개선"
+          "기술점수 전일 대비 -11점"
         ],
         "advisoryOnly": true
       }
@@ -708,23 +714,21 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
         "score": 12.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 10.0,
-        "dayDelta": 2.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 12.0,
+        "dayDelta": 0.0,
         "deltaFromPick": null,
-        "rsi14": 49.2,
-        "ret5": -4.07,
-        "ret20": -2.2,
-        "change1d": 0.53,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
-        "reasons": [
-          "기술점수 전일 대비 +2점 개선"
-        ],
+        "rsi14": 47.7,
+        "ret5": -4.48,
+        "ret20": -2.61,
+        "change1d": 1.91,
+        "signal": "TECH_NORMAL",
+        "signalLabel": "기술 중립",
+        "severity": "neutral",
+        "reasons": [],
         "advisoryOnly": true
       }
     },
@@ -769,22 +773,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 20.0,
-        "dayDelta": 2.0,
+        "score": 12.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 22.0,
+        "dayDelta": -10.0,
         "deltaFromPick": null,
-        "rsi14": 48.1,
-        "ret5": 10.91,
-        "ret20": 7.64,
-        "change1d": -2.52,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "rsi14": 45.9,
+        "ret5": 3.97,
+        "ret20": -2.75,
+        "change1d": -5.49,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +2점 개선"
+          "기술점수 전일 대비 -10점"
         ],
         "advisoryOnly": true
       }
@@ -857,22 +861,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 26.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 23.0,
-        "dayDelta": 3.0,
+        "score": 23.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 26.0,
+        "dayDelta": -3.0,
         "deltaFromPick": null,
-        "rsi14": 57.3,
-        "ret5": 8.4,
-        "ret20": 41.2,
-        "change1d": 2.38,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "rsi14": 56.1,
+        "ret5": 5.77,
+        "ret20": 26.23,
+        "change1d": -1.72,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +3점 개선"
+          "기술점수 전일 대비 -3점"
         ],
         "advisoryOnly": true
       }
@@ -933,22 +937,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 15.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 12.0,
-        "dayDelta": 3.0,
+        "score": 10.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 15.0,
+        "dayDelta": -5.0,
         "deltaFromPick": null,
-        "rsi14": 42.7,
-        "ret5": 1.25,
-        "ret20": -2.73,
-        "change1d": -0.5,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "rsi14": 44.1,
+        "ret5": 4.19,
+        "ret20": -5.54,
+        "change1d": -3.61,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +3점 개선"
+          "기술점수 전일 대비 -5점"
         ],
         "advisoryOnly": true
       }
@@ -1008,22 +1012,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 23.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 26.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 23.0,
-        "dayDelta": 0.0,
+        "dayDelta": 3.0,
         "deltaFromPick": null,
-        "rsi14": 56.9,
-        "ret5": 5.24,
-        "ret20": 30.38,
-        "change1d": 0.0,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
+        "rsi14": 57.4,
+        "ret5": 6.21,
+        "ret20": 25.18,
+        "change1d": -0.76,
+        "signal": "TECH_IMPROVING",
+        "signalLabel": "기술 흐름 개선",
+        "severity": "green",
         "reasons": [
-          "20일 수익률 +30.4% 급등"
+          "기술점수 전일 대비 +3점 개선"
         ],
         "advisoryOnly": true
       }
@@ -1070,22 +1074,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 29.0,
-        "score": 18.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 10.0,
-        "dayDelta": 8.0,
-        "deltaFromPick": -11.0,
-        "rsi14": 45.8,
-        "ret5": 6.59,
-        "ret20": -2.64,
-        "change1d": 0.45,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "score": 10.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 18.0,
+        "dayDelta": -8.0,
+        "deltaFromPick": -19.0,
+        "rsi14": 41.7,
+        "ret5": 0.48,
+        "ret20": -7.61,
+        "change1d": -4.97,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +8점 개선"
+          "기술점수 전일 대비 -8점"
         ],
         "advisoryOnly": true
       }
@@ -1132,21 +1136,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 27.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 24.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 22.0,
-        "dayDelta": 0.0,
-        "deltaFromPick": -5.0,
-        "rsi14": 52.4,
-        "ret5": 11.52,
-        "ret20": 11.17,
-        "change1d": -1.84,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "dayDelta": 2.0,
+        "deltaFromPick": -3.0,
+        "rsi14": 59.2,
+        "ret5": 16.83,
+        "ret20": 23.82,
+        "change1d": 1.76,
+        "signal": "TECH_IMPROVING",
+        "signalLabel": "기술 흐름 개선",
+        "severity": "green",
+        "reasons": [
+          "기술점수 전일 대비 +2점 개선"
+        ],
         "advisoryOnly": true
       }
     },
@@ -1192,21 +1198,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 28.0,
-        "score": 21.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 20.0,
-        "dayDelta": 1.0,
-        "deltaFromPick": -7.0,
-        "rsi14": 45.7,
-        "ret5": 5.5,
-        "ret20": 4.18,
-        "change1d": -2.92,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "score": 10.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 21.0,
+        "dayDelta": -11.0,
+        "deltaFromPick": -18.0,
+        "rsi14": 41.1,
+        "ret5": -4.88,
+        "ret20": -4.97,
+        "change1d": -6.4,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
+        "reasons": [
+          "기술점수 전일 대비 -11점"
+        ],
         "advisoryOnly": true
       }
     },
@@ -1251,22 +1259,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 27.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 20.0,
-        "dayDelta": 2.0,
-        "deltaFromPick": -5.0,
-        "rsi14": 49.2,
-        "ret5": 5.0,
-        "ret20": 11.64,
-        "change1d": -0.77,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "score": 14.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 22.0,
+        "dayDelta": -8.0,
+        "deltaFromPick": -13.0,
+        "rsi14": 46.0,
+        "ret5": -1.84,
+        "ret20": 1.49,
+        "change1d": -5.56,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +2점 개선"
+          "기술점수 전일 대비 -8점"
         ],
         "advisoryOnly": true
       }
@@ -1339,17 +1347,17 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 25.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 21.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 22.0,
-        "dayDelta": 0.0,
-        "deltaFromPick": -3.0,
-        "rsi14": 52.3,
-        "ret5": 9.16,
-        "ret20": 26.23,
-        "change1d": 0.1,
+        "dayDelta": -1.0,
+        "deltaFromPick": -4.0,
+        "rsi14": 48.8,
+        "ret5": 3.74,
+        "ret20": 9.91,
+        "change1d": -5.7,
         "signal": "TECH_NORMAL",
         "signalLabel": "기술 중립",
         "severity": "neutral",
@@ -1425,21 +1433,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 26.0,
-        "score": 26.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 21.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 26.0,
-        "dayDelta": 0.0,
-        "deltaFromPick": 0.0,
-        "rsi14": 57.7,
-        "ret5": 10.98,
-        "ret20": 23.81,
-        "change1d": 0.12,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "dayDelta": -5.0,
+        "deltaFromPick": -5.0,
+        "rsi14": 60.7,
+        "ret5": 10.7,
+        "ret20": 17.04,
+        "change1d": -0.59,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
+        "reasons": [
+          "기술점수 전일 대비 -5점"
+        ],
         "advisoryOnly": true
       }
     },
@@ -1484,22 +1494,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 26.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 24.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 22.0,
-        "dayDelta": 0.0,
-        "deltaFromPick": -4.0,
-        "rsi14": 69.3,
-        "ret5": 14.85,
-        "ret20": 55.56,
-        "change1d": 1.5,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
+        "dayDelta": 2.0,
+        "deltaFromPick": -2.0,
+        "rsi14": 66.3,
+        "ret5": 3.18,
+        "ret20": 41.78,
+        "change1d": -3.34,
+        "signal": "TECH_IMPROVING",
+        "signalLabel": "기술 흐름 개선",
+        "severity": "green",
         "reasons": [
-          "20일 수익률 +55.6% 급등"
+          "기술점수 전일 대비 +2점 개선"
         ],
         "advisoryOnly": true
       }
@@ -1548,17 +1558,17 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 29.0,
         "score": 23.0,
-        "previousTradeDate": "2026-12-17",
+        "previousTradeDate": "2026-12-18",
         "previousScore": 23.0,
         "dayDelta": 0.0,
         "deltaFromPick": -6.0,
-        "rsi14": 57.2,
-        "ret5": 7.23,
-        "ret20": 22.66,
-        "change1d": 0.83,
+        "rsi14": 54.7,
+        "ret5": 1.46,
+        "ret20": 21.0,
+        "change1d": -2.17,
         "signal": "TECH_NORMAL",
         "signalLabel": "기술 중립",
         "severity": "neutral",
@@ -1610,22 +1620,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 30.0,
         "score": 23.0,
-        "previousTradeDate": "2026-12-17",
+        "previousTradeDate": "2026-12-18",
         "previousScore": 23.0,
         "dayDelta": 0.0,
         "deltaFromPick": -7.0,
-        "rsi14": 58.5,
-        "ret5": 5.47,
-        "ret20": 40.79,
-        "change1d": -2.84,
+        "rsi14": 54.5,
+        "ret5": 3.84,
+        "ret20": 32.1,
+        "change1d": -2.83,
         "signal": "TECH_NORMAL",
         "signalLabel": "기술 중립",
         "severity": "neutral",
         "reasons": [
-          "20일 수익률 +40.8% 급등"
+          "20일 수익률 +32.1% 급등"
         ],
         "advisoryOnly": true
       }
@@ -1671,22 +1681,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 26.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 18.0,
-        "dayDelta": 4.0,
-        "deltaFromPick": -4.0,
-        "rsi14": 48.6,
-        "ret5": 3.29,
-        "ret20": 8.51,
-        "change1d": -3.7,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "score": 12.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 22.0,
+        "dayDelta": -10.0,
+        "deltaFromPick": -14.0,
+        "rsi14": 43.1,
+        "ret5": -9.68,
+        "ret20": 0.6,
+        "change1d": -10.4,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +4점 개선"
+          "기술점수 전일 대비 -10점"
         ],
         "advisoryOnly": true
       }
@@ -1732,23 +1742,21 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 28.0,
         "score": 21.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 27.0,
-        "dayDelta": -6.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 21.0,
+        "dayDelta": 0.0,
         "deltaFromPick": -7.0,
-        "rsi14": 54.1,
-        "ret5": 2.06,
-        "ret20": 1.93,
-        "change1d": -8.58,
-        "signal": "TECH_CAUTION",
-        "signalLabel": "단기 과열 경계",
-        "severity": "orange",
-        "reasons": [
-          "기술점수 전일 대비 -6점"
-        ],
+        "rsi14": 54.8,
+        "ret5": 1.24,
+        "ret20": 0.32,
+        "change1d": -0.96,
+        "signal": "TECH_NORMAL",
+        "signalLabel": "기술 중립",
+        "severity": "neutral",
+        "reasons": [],
         "advisoryOnly": true
       }
     },
@@ -1793,21 +1801,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 27.0,
-        "score": 17.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 18.0,
-        "dayDelta": -1.0,
-        "deltaFromPick": -10.0,
-        "rsi14": 50.8,
-        "ret5": 2.13,
-        "ret20": -3.71,
-        "change1d": -1.62,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "score": 8.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 17.0,
+        "dayDelta": -9.0,
+        "deltaFromPick": -19.0,
+        "rsi14": 47.7,
+        "ret5": -1.89,
+        "ret20": -4.65,
+        "change1d": -5.47,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
+        "reasons": [
+          "기술점수 전일 대비 -9점"
+        ],
         "advisoryOnly": true
       }
     },
@@ -1853,23 +1863,21 @@
         "exitReason": "사용자 전량매도 확정"
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 27.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 20.0,
-        "dayDelta": 2.0,
-        "deltaFromPick": -5.0,
-        "rsi14": 48.1,
-        "ret5": 9.96,
-        "ret20": 13.85,
-        "change1d": 1.67,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
-        "reasons": [
-          "기술점수 전일 대비 +2점 개선"
-        ],
+        "score": 21.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 22.0,
+        "dayDelta": -1.0,
+        "deltaFromPick": -6.0,
+        "rsi14": 45.1,
+        "ret5": -4.8,
+        "ret20": 5.52,
+        "change1d": -4.11,
+        "signal": "TECH_NORMAL",
+        "signalLabel": "기술 중립",
+        "severity": "neutral",
+        "reasons": [],
         "advisoryOnly": true
       }
     },
@@ -1914,21 +1922,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 28.0,
-        "score": 6.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 2.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 6.0,
-        "dayDelta": 0.0,
-        "deltaFromPick": -22.0,
-        "rsi14": 35.5,
-        "ret5": -1.97,
-        "ret20": -17.14,
-        "change1d": -2.35,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "dayDelta": -4.0,
+        "deltaFromPick": -26.0,
+        "rsi14": 30.4,
+        "ret5": -11.3,
+        "ret20": -25.56,
+        "change1d": -6.28,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
+        "reasons": [
+          "기술점수 전일 대비 -4점"
+        ],
         "advisoryOnly": true
       }
     },
@@ -1973,23 +1983,21 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 25.0,
         "score": 23.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 21.0,
-        "dayDelta": 2.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 23.0,
+        "dayDelta": 0.0,
         "deltaFromPick": -2.0,
-        "rsi14": 57.6,
-        "ret5": 6.82,
-        "ret20": 17.7,
-        "change1d": -1.67,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
-        "reasons": [
-          "기술점수 전일 대비 +2점 개선"
-        ],
+        "rsi14": 56.5,
+        "ret5": 0.57,
+        "ret20": 11.45,
+        "change1d": -0.43,
+        "signal": "TECH_NORMAL",
+        "signalLabel": "기술 중립",
+        "severity": "neutral",
+        "reasons": [],
         "advisoryOnly": true
       }
     },
@@ -2034,17 +2042,17 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 28.0,
-        "score": 24.0,
-        "previousTradeDate": "2026-12-17",
+        "score": 22.0,
+        "previousTradeDate": "2026-12-18",
         "previousScore": 24.0,
-        "dayDelta": 0.0,
-        "deltaFromPick": -4.0,
-        "rsi14": 48.6,
-        "ret5": 13.37,
-        "ret20": 20.72,
-        "change1d": 1.52,
+        "dayDelta": -2.0,
+        "deltaFromPick": -6.0,
+        "rsi14": 46.8,
+        "ret5": 9.92,
+        "ret20": 13.54,
+        "change1d": -6.03,
         "signal": "TECH_NORMAL",
         "signalLabel": "기술 중립",
         "severity": "neutral",
@@ -2093,22 +2101,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 21.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 20.0,
-        "dayDelta": 2.0,
-        "deltaFromPick": 1.0,
-        "rsi14": 45.4,
-        "ret5": 3.92,
-        "ret20": 1.84,
-        "change1d": -0.65,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "score": 12.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 22.0,
+        "dayDelta": -10.0,
+        "deltaFromPick": -9.0,
+        "rsi14": 43.7,
+        "ret5": -0.33,
+        "ret20": 4.01,
+        "change1d": -5.1,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +2점 개선"
+          "기술점수 전일 대비 -10점"
         ],
         "advisoryOnly": true
       }
@@ -2154,22 +2162,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 24.0,
-        "score": 16.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 19.0,
-        "dayDelta": -3.0,
-        "deltaFromPick": -8.0,
-        "rsi14": 47.2,
-        "ret5": 3.14,
-        "ret20": 0.82,
-        "change1d": -0.61,
+        "score": 10.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 16.0,
+        "dayDelta": -6.0,
+        "deltaFromPick": -14.0,
+        "rsi14": 44.4,
+        "ret5": -2.43,
+        "ret20": -1.84,
+        "change1d": -3.02,
         "signal": "TECH_CAUTION",
         "signalLabel": "단기 과열 경계",
         "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 -3점"
+          "기술점수 전일 대비 -6점"
         ],
         "advisoryOnly": true
       }
@@ -2227,23 +2235,21 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 23.0,
         "score": 10.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 24.0,
-        "dayDelta": -14.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 10.0,
+        "dayDelta": 0.0,
         "deltaFromPick": -13.0,
-        "rsi14": 46.5,
-        "ret5": -3.24,
-        "ret20": 20.59,
-        "change1d": -4.86,
-        "signal": "TECH_CAUTION",
-        "signalLabel": "단기 과열 경계",
-        "severity": "orange",
-        "reasons": [
-          "기술점수 전일 대비 -14점"
-        ],
+        "rsi14": 46.0,
+        "ret5": -6.45,
+        "ret20": 7.4,
+        "change1d": -0.53,
+        "signal": "TECH_NORMAL",
+        "signalLabel": "기술 중립",
+        "severity": "neutral",
+        "reasons": [],
         "advisoryOnly": true
       }
     },
@@ -2300,22 +2306,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 24.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 20.0,
-        "dayDelta": 2.0,
-        "deltaFromPick": -2.0,
-        "rsi14": 49.8,
-        "ret5": 4.9,
-        "ret20": 6.74,
-        "change1d": -0.27,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "score": 14.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 22.0,
+        "dayDelta": -8.0,
+        "deltaFromPick": -10.0,
+        "rsi14": 46.5,
+        "ret5": 0.85,
+        "ret20": 0.85,
+        "change1d": -0.97,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +2점 개선"
+          "기술점수 전일 대비 -8점"
         ],
         "advisoryOnly": true
       }
@@ -2373,22 +2379,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 22.0,
-        "score": 12.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 23.0,
-        "dayDelta": -11.0,
-        "deltaFromPick": -10.0,
-        "rsi14": 50.9,
-        "ret5": 0.8,
-        "ret20": 4.46,
-        "change1d": -1.56,
-        "signal": "TECH_CAUTION",
-        "signalLabel": "단기 과열 경계",
-        "severity": "orange",
+        "score": 25.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 12.0,
+        "dayDelta": 13.0,
+        "deltaFromPick": 3.0,
+        "rsi14": 58.3,
+        "ret5": 5.6,
+        "ret20": 8.2,
+        "change1d": 2.96,
+        "signal": "TECH_IMPROVING",
+        "signalLabel": "기술 흐름 개선",
+        "severity": "green",
         "reasons": [
-          "기술점수 전일 대비 -11점"
+          "기술점수 전일 대비 +13점 개선"
         ],
         "advisoryOnly": true
       }
@@ -2446,23 +2452,21 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 12.0,
         "score": 23.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 26.0,
-        "dayDelta": -3.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 23.0,
+        "dayDelta": 0.0,
         "deltaFromPick": 11.0,
-        "rsi14": 55.6,
-        "ret5": 9.63,
-        "ret20": 25.92,
-        "change1d": 4.14,
-        "signal": "TECH_CAUTION",
-        "signalLabel": "단기 과열 경계",
-        "severity": "orange",
-        "reasons": [
-          "기술점수 전일 대비 -3점"
-        ],
+        "rsi14": 54.1,
+        "ret5": -1.46,
+        "ret20": 17.04,
+        "change1d": -2.87,
+        "signal": "TECH_NORMAL",
+        "signalLabel": "기술 중립",
+        "severity": "neutral",
+        "reasons": [],
         "advisoryOnly": true
       }
     },
@@ -2519,22 +2523,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 2.0,
-        "score": 26.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 23.0,
-        "dayDelta": 3.0,
-        "deltaFromPick": 24.0,
-        "rsi14": 55.2,
-        "ret5": 4.07,
-        "ret20": 16.68,
-        "change1d": 3.64,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "score": 23.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 26.0,
+        "dayDelta": -3.0,
+        "deltaFromPick": 21.0,
+        "rsi14": 53.7,
+        "ret5": 2.01,
+        "ret20": 16.0,
+        "change1d": 0.55,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
         "reasons": [
-          "기술점수 전일 대비 +3점 개선"
+          "기술점수 전일 대비 -3점"
         ],
         "advisoryOnly": true
       }
@@ -2592,21 +2596,23 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 29.0,
-        "score": 22.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 24.0,
-        "dayDelta": -2.0,
-        "deltaFromPick": -7.0,
-        "rsi14": 50.8,
-        "ret5": 8.28,
-        "ret20": 3.06,
-        "change1d": -0.9,
-        "signal": "TECH_NORMAL",
-        "signalLabel": "기술 중립",
-        "severity": "neutral",
-        "reasons": [],
+        "score": 12.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 22.0,
+        "dayDelta": -10.0,
+        "deltaFromPick": -17.0,
+        "rsi14": 46.6,
+        "ret5": 1.2,
+        "ret20": -1.41,
+        "change1d": -4.98,
+        "signal": "TECH_CAUTION",
+        "signalLabel": "단기 과열 경계",
+        "severity": "orange",
+        "reasons": [
+          "기술점수 전일 대비 -10점"
+        ],
         "advisoryOnly": true
       }
     },
@@ -2663,22 +2669,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 28.0,
         "score": 23.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 22.0,
-        "dayDelta": 1.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 23.0,
+        "dayDelta": 0.0,
         "deltaFromPick": -5.0,
-        "rsi14": 55.7,
-        "ret5": 9.19,
-        "ret20": 34.92,
-        "change1d": 0.07,
+        "rsi14": 53.2,
+        "ret5": 5.81,
+        "ret20": 30.1,
+        "change1d": -2.95,
         "signal": "TECH_NORMAL",
         "signalLabel": "기술 중립",
         "severity": "neutral",
         "reasons": [
-          "20일 수익률 +34.9% 급등"
+          "20일 수익률 +30.1% 급등"
         ],
         "advisoryOnly": true
       }
@@ -2735,24 +2741,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": null,
-        "score": 19.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 22.0,
-        "dayDelta": -3.0,
+        "score": 23.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 19.0,
+        "dayDelta": 4.0,
         "deltaFromPick": null,
-        "rsi14": 58.4,
-        "ret5": 21.0,
-        "ret20": 30.43,
-        "change1d": 1.8,
-        "signal": "TECH_SELL_REVIEW",
-        "signalLabel": "단기 매도 검토",
-        "severity": "red",
+        "rsi14": 56.3,
+        "ret5": 19.65,
+        "ret20": 21.49,
+        "change1d": -8.13,
+        "signal": "TECH_IMPROVING",
+        "signalLabel": "기술 흐름 개선",
+        "severity": "green",
         "reasons": [
-          "기술점수 전일 대비 -3점",
-          "5일 수익률 +21.0% 급등",
-          "20일 수익률 +30.4% 급등"
+          "기술점수 전일 대비 +4점 개선"
         ],
         "advisoryOnly": true
       }
@@ -2810,22 +2814,22 @@
         "exitPrice": null
       },
       "technical": {
-        "tradeDate": "2026-12-18",
+        "tradeDate": "2026-12-22",
         "scoreAtPick": 26.0,
-        "score": 25.0,
-        "previousTradeDate": "2026-12-17",
-        "previousScore": 22.0,
-        "dayDelta": 3.0,
-        "deltaFromPick": -1.0,
-        "rsi14": 54.5,
-        "ret5": 19.52,
-        "ret20": 22.44,
-        "change1d": 4.29,
-        "signal": "TECH_IMPROVING",
-        "signalLabel": "기술 흐름 개선",
-        "severity": "green",
+        "score": 23.0,
+        "previousTradeDate": "2026-12-18",
+        "previousScore": 25.0,
+        "dayDelta": -2.0,
+        "deltaFromPick": -3.0,
+        "rsi14": 56.7,
+        "ret5": 24.42,
+        "ret20": 19.14,
+        "change1d": -6.37,
+        "signal": "TECH_NORMAL",
+        "signalLabel": "기술 중립",
+        "severity": "neutral",
         "reasons": [
-          "기술점수 전일 대비 +3점 개선"
+          "5일 수익률 +24.4% 급등"
         ],
         "advisoryOnly": true
       }
