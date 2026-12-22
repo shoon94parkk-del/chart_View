@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-22T02:52:56.472133+00:00",
+  "generatedAt": "2026-12-22T09:56:49.610289+00:00",
   "source": "github-actions-daily-change-v67",
   "heatmap": {
     "results": [
       {
         "ticker": "005930.KS",
         "name": "삼성전자",
-        "price": 180800.0,
-        "change": -2.59,
-        "marketCap": 1159123089489920.0,
-        "asOf": "2026-12-22T11:52:17+09:00",
+        "price": 178100.0,
+        "change": -4.04,
+        "marketCap": 1174751670173696.0,
+        "asOf": "2026-12-22T18:55:23+09:00",
         "source": "Naver Finance KRX/Koscom",
         "stale": false
       },
       {
         "ticker": "000660.KS",
         "name": "SK하이닉스",
-        "price": 1192000.0,
-        "change": -4.41,
-        "marketCap": 853964857802752.0,
-        "asOf": "2026-12-22T11:52:16+09:00",
+        "price": 1174000.0,
+        "change": -5.85,
+        "marketCap": 839156213219328.0,
+        "asOf": "2026-12-22T18:56:25+09:00",
         "source": "Naver Finance KRX/Koscom",
         "stale": false
       },
       {
         "ticker": "207940.KS",
         "name": "삼성바이오로직스",
-        "price": 1411000.0,
-        "change": 3.37,
-        "marketCap": 65487853584384.0,
-        "asOf": "2026-12-22T11:52:24+09:00",
+        "price": 1409000.0,
+        "change": 3.22,
+        "marketCap": 68155875524608.0,
+        "asOf": "2026-12-22T18:56:25+09:00",
         "source": "Naver Finance KRX/Koscom",
         "stale": false
       },
@@ -38,18 +38,18 @@
         "name": "현대차",
         "price": 313500.0,
         "change": -0.16,
-        "marketCap": 77643403755520.0,
-        "asOf": "2026-12-22T11:52:24+09:00",
+        "marketCap": 82110194909184.0,
+        "asOf": "2026-12-22T18:56:26+09:00",
         "source": "Naver Finance KRX/Koscom",
         "stale": false
       },
       {
         "ticker": "000270.KS",
         "name": "기아",
-        "price": 107500.0,
-        "change": 4.17,
-        "marketCap": 39938850553856.0,
-        "asOf": "2026-12-22T11:52:22+09:00",
+        "price": 106000.0,
+        "change": 2.71,
+        "marketCap": 41832335540224.0,
+        "asOf": "2026-12-22T18:56:24+09:00",
         "source": "Naver Finance KRX/Koscom",
         "stale": false
       },
@@ -58,28 +58,28 @@
         "name": "LG에너지솔루션",
         "price": 349000.0,
         "change": -0.85,
-        "marketCap": 83070002659328.0,
-        "asOf": "2026-12-22T11:52:20+09:00",
+        "marketCap": 81782997254144.0,
+        "asOf": "2026-12-22T18:56:22+09:00",
         "source": "Naver Finance KRX/Koscom",
         "stale": false
       },
       {
         "ticker": "035420.KS",
         "name": "NAVER",
-        "price": 156700.0,
-        "change": 0.06,
-        "marketCap": 24452949606400.0,
-        "asOf": "2026-12-22T11:52:21+09:00",
+        "price": 155400.0,
+        "change": -0.77,
+        "marketCap": 24484239114240.0,
+        "asOf": "2026-12-22T18:56:20+09:00",
         "source": "Naver Finance KRX/Koscom",
         "stale": false
       },
       {
         "ticker": "068270.KS",
         "name": "셀트리온",
-        "price": 211500.0,
-        "change": 1.93,
-        "marketCap": 47210481844224.0,
-        "asOf": "2026-12-22T11:52:21+09:00",
+        "price": 213000.0,
+        "change": 2.65,
+        "marketCap": 48120566120448.0,
+        "asOf": "2026-12-22T18:56:23+09:00",
         "source": "Naver Finance KRX/Koscom",
         "stale": false
       },
@@ -88,7 +88,7 @@
         "name": "NVIDIA Corporation",
         "price": 141.44,
         "change": 0.1558,
-        "marketCap": 3389279961088.0,
+        "marketCap": 3394560065536.0,
         "asOf": "2026-12-21T21:00:00+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -98,7 +98,7 @@
         "name": "Apple Inc.",
         "price": 342.01,
         "change": 1.2583,
-        "marketCap": 4908390023168.0,
+        "marketCap": 4970151673856.0,
         "asOf": "2026-12-21T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -108,7 +108,7 @@
         "name": "Microsoft Corporation",
         "price": 458.76,
         "change": 1.4619,
-        "marketCap": 3357753737216.0,
+        "marketCap": 3406840987648.0,
         "asOf": "2026-12-21T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -118,7 +118,7 @@
         "name": "Alphabet Inc.",
         "price": 290.16,
         "change": 2.7151,
-        "marketCap": 3472931946496.0,
+        "marketCap": 3567226978304.0,
         "asOf": "2026-12-21T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -128,7 +128,7 @@
         "name": "Amazon.com, Inc.",
         "price": 269.62,
         "change": 1.982,
-        "marketCap": 2858777575424.0,
+        "marketCap": 2915438166016.0,
         "asOf": "2026-12-21T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -138,7 +138,7 @@
         "name": "Taiwan Semiconductor Manufactur",
         "price": 358.04,
         "change": 0.8393,
-        "marketCap": 1841509040128.0,
+        "marketCap": 1856964788224.0,
         "asOf": "2026-12-21T21:00:02+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -148,7 +148,7 @@
         "name": "Meta Platforms, Inc.",
         "price": 722.49,
         "change": 1.4078,
-        "marketCap": 1821219618816.0,
+        "marketCap": 1846858612736.0,
         "asOf": "2026-12-21T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -158,7 +158,7 @@
         "name": "Broadcom Inc.",
         "price": 399.79,
         "change": 2.235,
-        "marketCap": 1870773878784.0,
+        "marketCap": 1912585977856.0,
         "asOf": "2026-12-21T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -168,7 +168,7 @@
         "name": "Tesla, Inc.",
         "price": 391.54,
         "change": -0.4551,
-        "marketCap": 1554738315264.0,
+        "marketCap": 1547662917632.0,
         "asOf": "2026-12-21T21:00:01+00:00",
         "source": "Yahoo daily close",
         "stale": false
@@ -178,7 +178,7 @@
         "name": "Advanced Micro Devices, Inc.",
         "price": 504.94,
         "change": -1.5404,
-        "marketCap": 848783867904.0,
+        "marketCap": 835708846080.0,
         "asOf": "2026-12-21T21:00:00+00:00",
         "source": "Yahoo daily close",
         "stale": false
