@@ -1,25 +1,25 @@
 {
   "schemaVersion": "earnings-events-v1",
-  "generatedAt": "2026-12-29T04:12:57.320082Z",
+  "generatedAt": "2026-12-30T02:39:49.123075Z",
   "sources": {
     "AAPL": {
       "status": "ok",
-      "checkedAt": "2026-12-29T04:12:57.320082Z",
-      "attemptedAt": "2026-12-29T04:12:57.320082Z",
+      "checkedAt": "2026-12-30T02:39:49.123075Z",
+      "attemptedAt": "2026-12-30T02:39:49.123075Z",
       "sourceUrl": "https://investor.apple.com/investor-relations/default.aspx",
       "evidenceUrl": "https://investor.apple.com/rss/Event.aspx?LanguageId=1"
     },
     "005930.KS": {
       "status": "ok",
-      "checkedAt": "2026-12-29T04:12:57.320082Z",
-      "attemptedAt": "2026-12-29T04:12:57.320082Z",
+      "checkedAt": "2026-12-30T02:39:49.123075Z",
+      "attemptedAt": "2026-12-30T02:39:49.123075Z",
       "sourceUrl": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
       "evidenceUrl": "https://www.samsung.com/global/ir/ir-events-presentations/events/"
     },
     "NVDA": {
       "status": "error",
       "checkedAt": "2026-12-22T03:18:40.996482Z",
-      "attemptedAt": "2026-12-29T04:12:57.320082Z",
+      "attemptedAt": "2026-12-30T02:39:49.123075Z",
       "errorCode": "ValueError",
       "sourceUrl": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx",
       "evidenceUrl": "https://investor.nvidia.com/rss/Event.aspx?LanguageId=1"
